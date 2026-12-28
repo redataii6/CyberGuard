@@ -39,7 +39,7 @@ Use `npm run test:watch` for interactive Jest runs. The jest-expo tests cover th
 
 In development, verify Dashboard opens, visit Vault, Tools, Scanner and Learn, exercise nested screens and back navigation, then open Settings from Dashboard. Open Login from Dashboard and exercise Register and both continuation buttons. These shortcuts leave Redux unchanged.
 
-In production only Auth is registered while signed out. With auth.isAuthenticated set to true, Main and Settings replace Auth. There is currently no way to sign in through the UI. Authentication and session handling remain Yahya's responsibility. All feature screens are placeholders. Do not enter real credentials.
+In production only Auth is registered while signed out. With auth.isAuthenticated set to true, Main and Settings replace Auth. There is currently no way to sign in through the UI. Authentication and session handling remain Yahya's responsibility. The [Vault](VAULT.md) has a separate device unlock prompt even during development. Other feature screens are placeholders. Do not enter real credentials.
 
 ## Layout and Git workflow
 
